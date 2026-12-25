@@ -1,0 +1,20 @@
+MiniMix 3.1 – AUTOMATISKA LOKALA TESTER
+Datum: 2026-12-25
+
+Godkänt i headless Chromium:
+- 24 300 slumpgenererade frågor över 81 kategori/läge/nivå-kombinationer.
+- Varje fråga har exakt 3 olika svar, varav ett enda rätt.
+- Genererade plus/minus-svar verifierade aritmetiskt (inga negativa differenser).
+- 25 separata spellägesvyer öppnas utan blockerande fel.
+- Fel svar stannar på samma fråga; korrekt svar går vidare.
+- Genomspelning av 5 frågor, resultat, statistik, stjärnor och återladdning.
+- Inställningar för kategorier sparas mellan sidladdningar.
+- Inga JS-konsolfel under testflödet.
+- Ingen horisontell scroll vid 402x874, 320x700 eller 874x402 CSS-pixlar.
+- Kontroll av overlay: resultatskärm dold från start.
+
+Kända begränsningar:
+- Testmiljön saknar emoji-font och visar därför vissa emojis som rutor i screenshots. Modern iOS Safari har normalt emoji-stöd, men renderingen på din specifika telefon är inte verifierad.
+- Ingen faktisk iPhone- eller PWA-installationstest har körts.
+- Safari-röst (sv-SE/en-GB) och djurläten kräver verkligt lyssningstest på iPhone.
+- Speltester täcker inte alla möjliga inlärningshistoriker/visuella teckenkombinationer.
